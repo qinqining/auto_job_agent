@@ -11,19 +11,9 @@ __pycache__/
 *.so
 .Python
 build/
-develop-eggs/
 dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
 *.egg-info/
-.installed.cfg
+.eggs/
 *.egg
 
 # 虚拟环境
@@ -55,8 +45,9 @@ Thumbs.db
 *.swo
 *~
 
-# 项目本地数据（可选：若不想把投递记录和简历推上去可取消注释）
-#email_log.csv
-#jobs.xlsx
-resume.md
-resume.pdf
+# 项目本地数据（按需取消注释）
+ #email_log.csv
+ #jobs.xlsx
+ 
+ resume.md
+ resume.pdf
